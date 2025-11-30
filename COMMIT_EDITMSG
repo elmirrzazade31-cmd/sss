@@ -1,0 +1,9 @@
+Implement a budget system for purchasing tours and remove history
+
+Integrates a user balance system for tour purchases, allowing users to buy tours if their balance is sufficient, and removes the history and add tour sections from the application.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 870f0db3-6595-4d78-8ea4-7c304b071202
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 11260df3-46f5-443f-a4f3-e7c2679c6070
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/e5d94e72-8909-4957-93c6-1043b22b6f79/870f0db3-6595-4d78-8ea4-7c304b071202/EnyPBBn

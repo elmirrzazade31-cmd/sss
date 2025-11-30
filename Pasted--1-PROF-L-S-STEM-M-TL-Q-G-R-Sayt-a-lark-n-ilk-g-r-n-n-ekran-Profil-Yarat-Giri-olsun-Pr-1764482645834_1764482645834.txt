@@ -1,0 +1,227 @@
+🔐 1. PROFİL SİSTEMİ (MÜTLƏQ GİRİŞ)
+
+Sayt açılarkən ilk görünən ekran Profil Yarat / Giriş olsun.
+Profilə giriş etmədən aşağıdakı bölmələr açılmasın:
+
+History
+
+Bələdçilər
+
+Tur əlavə et
+
+Tur alma
+
+Bilet endir
+
+Əlaqə forması göndərmək
+
+Profil məlumatları:
+
+Ad
+
+Email
+
+Səyahət növü
+
+Büdcə
+
+Maraqlar
+
+Region seçimləri
+
+Səyahət tarixi arzuları
+
+History məlumatları (turlar + sorğular)
+
+🏔 2. DİZAYN TƏLƏBLƏRİ
+
+Arxa fon Azərbaycan dağları ilə yüksək keyfiyyətdə (4K) olsun.
+
+UI modern, animasiyalı, blur effektli, professional.
+
+Hər səhifədə yumşaq keçidlər.
+
+Bələdçilərin şəkli göstərilməsin (yalnız ikon + ad + məlumat).
+
+❌ 3. AXTARIŞ PANELİ TAMAMİLƏ SİLİNSİN
+
+Layihənin əvvəlki versiyalarındakı “axtarış” hissəsi tamamilə olsun-bitsin — yeni sistemdə yoxdur.
+
+🧭 4. TUR SİSTEMİ — TUR ALMA VƏ SATIŞ
+
+İstifadəçi tur seçəndə və ya tur alanda sistem aşağıdakı sualları versin:
+
+Neçə nəfər gedəcək?
+
+Gediş tarixi?
+
+Geri dönüş tarixi?
+
+Büdcən nə qədərdir?
+
+Nəqliyyat seçimləri?
+
+Otel qalmaq istəyirsən? (bəli/xeyr)
+
+Nə cür tur istəyirsən? (Dağ, Mədəniyyət, Qarabağ, Şəhər, Adventure və s.)
+
+✔ Tur alındıqdan sonra sistem avtomatik olaraq:
+
+Elektron Bilet (PDF) yaratsın
+
+Biletin üzərində:
+
+Tur adı
+
+İstifadəçi adı
+
+Neçə nəfər üçün alındığı
+
+Tariх
+
+Booking ID
+
+QR kod olsun
+
+“Bileti Endir” düyməsi aktiv olsun
+
+Bu tur avtomatik olaraq History → Turlarım bölməsinə düşsün
+
+🎟 5. TUR ƏLAVƏ ET (ORGANİZATOR ÜÇÜN)
+
+Əlavə edilən hər tur üçün aşağıdakılar daxil edilsin:
+
+Turun adı
+
+Region
+
+Qiymət
+
+Marşrut
+
+Nəqliyyat
+
+Açıklama
+
+Xidmətlər paketi
+
+Tur əlavə ediləndə də eyni qaydada:
+
+Bilet generasiya olunur
+
+Tur History bölməsinə düşür
+
+🧑‍🧭 6. BƏLƏDÇİLƏR SİSTEMİ
+
+Ayrı bir “Bələdçilər” səhifəsi olsun.
+
+Hər bələdçidə aşağıdakılar görünsün:
+
+Adı
+
+Təcrübəsi (məs: 5 il təcrübə)
+
+Region üzrə mütəxəssisliyi
+
+“Bələdçi ilə əlaqə” düyməsi
+
+✔ Bələdçi şəkli GÖSTƏRİLMƏSİN.
+✔ “Bələdçi ilə əlaqə” düyməsi işləsin
+
+Düyməyə basanda mesaj/sorğu göndərmə forması açılsın.
+
+Sorğu göndəriləndə:
+
+Sorğu həmçinin History → Sorğularım bölməsinə düşsün.
+
+📞 7. ƏLAQƏ SİSTEMİ (CONTACT FORM)
+
+Ayrıca “Əlaqə” səhifəsi olsun.
+
+Formada:
+
+Ad
+
+Email
+
+Mövzu
+
+Sorğu
+
+Əlaqə nömrəsi avtomatik göstərilsin: +994 10 524 17 85
+
+Göndərilən sorğu:
+
+History → Sorğularım bölməsinə avtomatik düşsün
+
+🕘 8. HISTORY — TAM ARXİV SİSTEMİ
+
+History bölməsi 2 hissəyə bölünsün:
+
+✔ Turlarım
+
+Aldığım turlar
+
+Əlavə etdiyim turlar (organizer kimi)
+
+Tur biletləri (yenidən endirmək üçün)
+
+Booking ID + tarix
+
+✔ Sorğularım
+
+Bələdçilərə göndərilən sorğular
+
+Əlaqə yerindən göndərilən sorğular
+
+Sorğu məzmunu
+
+Tarix
+
+⛔ Profilə giriş etmədən history açılmasın.
+
+📘 9. HAQQIMIZDA SƏHİFƏSİ — UZUN VƏ PROFESİONAL OLSUN
+
+Missiya
+
+Komanda
+
+Məqsəd
+
+Layihənin yaradılma hekayəsi
+
+2025 vizyonu
+
+Azərbaycan turizminin inkişafına töhfə
+
+📦 10. TEXNOLOJİ TƏLƏBLƏR
+
+Layihə tam işlək şəkildə hazırlanmalıdır:
+
+Backend:
+
+Python (Flask / Django) — stabil və xətasız
+
+Database: SQLite və ya PostgreSQL
+
+Frontend:
+
+React / Next.js
+
+4K UI
+
+Animasiya + blur effektlər
+
+Digər:
+
+QR kod generatoru
+
+PDF bilet generatoru
+
+History üçün server-side saxlanma
+
+Tam mobil uyğun dizayn
+
+✔ İSTƏDİYİM NƏTİCƏ
+
+Bu tələblərə 100% uyğun, xətasız, stabil, tam funksional turizm platforması kodu.
